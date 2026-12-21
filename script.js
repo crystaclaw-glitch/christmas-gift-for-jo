@@ -47,4 +47,4 @@ async function lights(){done.t=1;await say('Pohonnya masih gelap nih. Bantuin ny
  await new Promise(res=>{const d=el('b st',tree(1));M.append(d);down();let n=0;d.querySelectorAll('.bulb').forEach(b=>b.onclick=ev=>{if(b.classList.contains('on'))return;b.classList.add('on');burst(ev.clientX,ev.clientY);if(++n==8)setTimeout(res,500)})});
  await say('Nyala semuaa ✨ cantik ya');menu()}
 async function finale(){await say('Udah kebuka semua ya…');await say('sekali lagi: Selamat Natal, Jo ❤️');await say('thanks a looot for existing, joo!');
- chips([['terimakasih annie imuut',async()=>{await say('hehe sama-sama cantikkk')}]])}
+ chips([['terimakasih annie imuut',async()=>{await say('hehe sama-sama joo')}]])}
